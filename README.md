@@ -1,4 +1,7 @@
-## Hi there 👋
+<p align="center"><img alt="tumblr_3f49c272802574db00f171093f4594c8_9f95735e_500" src="https://github.com/user-attachments/assets/1a02a414-5d66-4f0b-8b46-cc5c6c413927" />
+<p align="center"> ${\textsf{\color{#800E13}There is no heaven or hell. Death is equal.}}$ 
+
+
 
 <!--
 **localxxalt/localxxalt** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
