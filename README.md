@@ -1,5 +1,4 @@
-<p align="center"><img alt="tumblr_0df01487a166bdd2b3a8b9dee82251af_08caa6ee_540" src="https://github.com/user-attachments/assets/bad90796-d41f-4a9d-9d18-2c6c61aea6c6" />
-<p align="center"> ${\textsf{\color{#f10222}She's my }}$<a href=https://github.com/iv4evr>Kagami</a>${\textsf{\color{#f10222}.}}$
+<p align="center"><img alt="tumblr_0df01487a166bdd2b3a8b9dee82251af_08caa6ee_540" src="https://tenor.com/g9wGF2aoiLw.gif" />
 
 
 
