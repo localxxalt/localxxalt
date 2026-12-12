@@ -1,4 +1,4 @@
-<p align="center"><img alt="tumblr_0df01487a166bdd2b3a8b9dee82251af_08caa6ee_540" src="https://tenor.com/g9wGF2aoiLw.gif" />
+<p align="center"><img alt="the-boys-edit" src="https://github.com/user-attachments/assets/3b8adbea-8761-4015-a937-6d9cb1eb5961" />
 
 
 
