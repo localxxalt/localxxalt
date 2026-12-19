@@ -1,4 +1,4 @@
-<p align="center"><img alt="the-boys-edit" src="https://github.com/user-attachments/assets/3b8adbea-8761-4015-a937-6d9cb1eb5961" />
+<p align="center"><img alt="4de3de11ba0d42edd9b26a5ac5080b3e" src="https://github.com/user-attachments/assets/fca20910-7a96-41d3-a7b2-d0e2bc8c150a" />
 
 
 
